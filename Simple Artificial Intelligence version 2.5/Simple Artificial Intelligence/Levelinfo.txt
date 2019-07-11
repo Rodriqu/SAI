@@ -1,0 +1,29 @@
+default -> 9.8
+default -> 20
+default -> 0.1
+
+
+//First line is float value of gravity
+//Second line is float value of starting speed
+//Third line is float value of how fast game speed rise
+
+//For example it can look this line can look like
+
+5
+10
+0.2
+
+//or
+
+5
+10
+
+//or
+
+5
+
+//or
+
+
+
+//blank lines are default values 

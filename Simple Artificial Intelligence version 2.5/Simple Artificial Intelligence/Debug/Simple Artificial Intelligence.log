@@ -1,0 +1,120 @@
+﻿  NeuralMenu_Buttons.cpp
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\neuralmenu_buttons.cpp(10): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\neuralmenu_buttons.cpp(11): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\neuralmenu_buttons.cpp(12): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\neuralmenu_buttons.cpp(14): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\neuralmenu_buttons.cpp(17): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\neuralmenu_buttons.cpp(18): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\neuralmenu_buttons.cpp(19): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\neuralmenu_buttons.cpp(23): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\neuralmenu_buttons.cpp(27): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\neuralmenu_buttons.cpp(36): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\neuralmenu_buttons.cpp(38): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\neuralmenu_buttons.cpp(40): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\neuralmenu_buttons.cpp(42): warning C4018: '<': signed/unsigned mismatch
+  StartMenu.cpp
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\startmenu.cpp(34): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\startmenu.cpp(54): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\startmenu.cpp(70): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\startmenu.cpp(119): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\startmenu.cpp(195): warning C4018: '<': signed/unsigned mismatch
+  Settings.cpp
+  SearchForFiles.cpp
+  ObstacleMenu.cpp
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\obstaclemenu.cpp(38): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\obstaclemenu.cpp(84): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\obstaclemenu.cpp(364): warning C4018: '>=': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\obstaclemenu.cpp(408): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\obstaclemenu.cpp(505): warning C4018: '<': signed/unsigned mismatch
+  AI.cpp
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\list.h(10): warning C4150: deletion of pointer to incomplete type 'Node'; no destructor called
+  c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\list.h(3): note: see declaration of 'Node'
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\ai.cpp(30): warning C4018: '<': signed/unsigned mismatch
+  Obstacle.cpp
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\obstacle.cpp(127): warning C4244: '=': conversion from 'const float' to 'int', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\obstacle.cpp(128): warning C4244: '=': conversion from 'const float' to 'int', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\obstacle.cpp(130): warning C4244: '=': conversion from 'const float' to 'int', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\obstacle.cpp(131): warning C4244: '=': conversion from 'const float' to 'int', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\obstacle.cpp(160): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\obstacle.cpp(163): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\obstacle.cpp(165): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  NodeList.cpp
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\list.h(10): warning C4150: deletion of pointer to incomplete type 'Node'; no destructor called
+  c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\list.h(3): note: see declaration of 'Node'
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\nodelist.cpp(115): warning C4018: '<': signed/unsigned mismatch
+  Node.cpp
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\list.h(10): warning C4150: deletion of pointer to incomplete type 'Node'; no destructor called
+  c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\list.h(3): note: see declaration of 'Node'
+  main.cpp
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\list.h(10): warning C4150: deletion of pointer to incomplete type 'Node'; no destructor called
+  c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\list.h(3): note: see declaration of 'Node'
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\main.cpp(10): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  ObstacleSettingsManager.cpp
+  Level.cpp
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\list.h(10): warning C4150: deletion of pointer to incomplete type 'Node'; no destructor called
+  c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\list.h(3): note: see declaration of 'Node'
+  Engine.cpp
+  Buttons.cpp
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\buttons.cpp(52): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\buttons.cpp(63): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\buttons.cpp(65): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\buttons.cpp(66): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  AIsDisplay.cpp
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aisdisplay.cpp(96): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  AIsControl.cpp
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\list.h(10): warning C4150: deletion of pointer to incomplete type 'Node'; no destructor called
+  c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\list.h(3): note: see declaration of 'Node'
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aiscontrol.cpp(16): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aiscontrol.cpp(33): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aiscontrol.cpp(63): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aiscontrol.cpp(101): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aiscontrol.cpp(111): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aiscontrol.cpp(112): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aiscontrol.cpp(133): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aiscontrol.cpp(177): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aiscontrol.cpp(200): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aiscontrol.cpp(215): warning C4018: '<': signed/unsigned mismatch
+  NeuralMenu.cpp
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\list.h(10): warning C4150: deletion of pointer to incomplete type 'Node'; no destructor called
+  c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\list.h(3): note: see declaration of 'Node'
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\neuralmenu.cpp(19): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\neuralmenu.cpp(29): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\neuralmenu.cpp(51): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\neuralmenu.cpp(79): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\neuralmenu.cpp(90): warning C4018: '<': signed/unsigned mismatch
+  AIManager.cpp
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\list.h(10): warning C4150: deletion of pointer to incomplete type 'Node'; no destructor called
+  c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\list.h(3): note: see declaration of 'Node'
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aimanager.cpp(28): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  AIBrainDisplay.cpp
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(18): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(24): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(38): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(44): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(56): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(62): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(124): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(128): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(132): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(157): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(159): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(160): warning C4018: '>': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(161): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(176): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(180): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(183): warning C4018: '>=': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(185): warning C4018: '>=': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(195): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(200): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(209): warning C4244: 'argument': conversion from 'float' to 'sf::Uint8', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(210): warning C4244: 'argument': conversion from 'float' to 'sf::Uint8', possible loss of data
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibraindisplay.cpp(212): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  AIBrain.cpp
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\list.h(10): warning C4150: deletion of pointer to incomplete type 'Node'; no destructor called
+  c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\list.h(3): note: see declaration of 'Node'
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibrain.cpp(23): warning C4018: '<': signed/unsigned mismatch
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\aibrain.cpp(57): warning C4018: '<': signed/unsigned mismatch
+  Generating Code...
+c:\users\rodri\desktop\nowy folder\sai v2\simple artificial intelligence version 2.5\simple artificial intelligence\obstacle.cpp(100): warning C4715: 'ObstacleControl::getNthToX': not all control paths return a value
+  Simple Artificial Intelligence.vcxproj -> C:\Users\rodri\Desktop\Nowy folder\SAI v2\Simple Artificial Intelligence version 2.5\Debug\Simple Artificial Intelligence.exe
+  Simple Artificial Intelligence.vcxproj -> C:\Users\rodri\Desktop\Nowy folder\SAI v2\Simple Artificial Intelligence version 2.5\Debug\Simple Artificial Intelligence.pdb (Full PDB)
